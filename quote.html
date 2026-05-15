@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Get a Quote | DEOL FREIGHT</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-fold {
+            background: linear-gradient(45deg, #3c2d27 0%, #251913 100%);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#7b2f00",
+                        "tertiary-container": "#009ee4",
+                        "outline-variant": "#e0c0b2",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#c4c7ca",
+                        "on-surface": "#251913",
+                        "primary": "#a14000",
+                        "inverse-primary": "#ffb694",
+                        "on-tertiary-fixed-variant": "#004b70",
+                        "tertiary-fixed-dim": "#8ccdff",
+                        "on-secondary": "#ffffff",
+                        "surface": "#fff8f6",
+                        "tertiary": "#006493",
+                        "on-surface-variant": "#584238",
+                        "secondary-container": "#dee0e3",
+                        "surface-dim": "#edd5cc",
+                        "background": "#fff8f6",
+                        "on-secondary-fixed-variant": "#44474a",
+                        "on-primary-fixed": "#351000",
+                        "on-background": "#251913",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#3c2d27",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#606366",
+                        "on-tertiary-container": "#00314a",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#fff1ec",
+                        "surface-container": "#ffeae1",
+                        "surface-container-high": "#fce3da",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed": "#191c1f",
+                        "secondary": "#5c5f62",
+                        "on-primary-container": "#531d00",
+                        "surface-variant": "#f6ded4",
+                        "primary-container": "#f36d21",
+                        "inverse-on-surface": "#ffede6",
+                        "on-tertiary-fixed": "#001e2f",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#fff8f6",
+                        "secondary-fixed": "#e1e2e6",
+                        "primary-fixed-dim": "#ffb694",
+                        "surface-tint": "#a14000",
+                        "outline": "#8c7166",
+                        "surface-container-highest": "#f6ded4",
+                        "primary-fixed": "#ffdbcc",
+                        "tertiary-fixed": "#cae6ff",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "sm": "8px",
+                        "container-max": "1440px",
+                        "lg": "24px",
+                        "gutter": "24px",
+                        "xl": "40px",
+                        "unit": "4px",
+                        "xs": "4px",
+                        "margin-desktop": "48px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "label-sm": ["Montserrat"],
+                        "label-bold": ["Montserrat"],
+                        "body-lg": ["Montserrat"],
+                        "body-md": ["Montserrat"],
+                        "h1": ["Montserrat"],
+                        "h2": ["Montserrat"],
+                        "h3": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "label-bold": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}]
+                    }
+                },
+            }
+        };
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- Top Utility Bar -->
+<div class="bg-inverse-surface text-on-primary py-2 hidden sm:block">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex justify-end gap-6 text-[12px] font-medium tracking-wide uppercase">
+<a class="flex items-center gap-2 hover:text-primary-fixed-dim transition-colors" href="tel:0410430003">
+<span class="material-symbols-outlined text-[16px]">call</span>
+            0410430003
+        </a>
+<a class="flex items-center gap-2 hover:text-primary-fixed-dim transition-colors" href="mailto:Deol.freight@outlook.com">
+<span class="material-symbols-outlined text-[16px]">mail</span>
+            Deol.freight@outlook.com
+        </a>
+</div>
+</div>
+<!-- TopNavBar -->
+<header class="bg-surface border-b border-outline-variant sticky top-0 z-50 h-20 flex items-center">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-4">
+<img alt="Deol Freight Carriers" class="h-10 w-auto" src="logo.png"/>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-bold text-body-md uppercase tracking-wide text-on-surface font-medium hover:text-primary transition-colors duration-200" href="index.html">Home</a>
+<a class="font-label-bold text-body-md uppercase tracking-wide text-on-surface font-medium hover:text-primary transition-colors duration-200" href="services.html">Services</a>
+<a class="font-label-bold text-body-md uppercase tracking-wide text-on-surface font-medium hover:text-primary transition-colors duration-200" href="services.html#fleet">Fleet</a>
+<a class="font-label-bold text-body-md uppercase tracking-wide text-on-surface font-medium hover:text-primary transition-colors duration-200" href="about.html">About Us</a>
+</nav>
+<div class="flex items-center gap-6">
+<a class="hidden lg:inline-flex items-center gap-2 font-label-bold text-body-md uppercase tracking-wide text-primary border-b-2 border-primary pb-1 active:scale-95 transition-transform duration-150" href="index.html">Get a Quote</a>
+<button class="material-symbols-outlined text-on-surface">search</button>
+<button class="md:hidden material-symbols-outlined text-on-surface">menu</button>
+</div>
+</div>
+</header>
+<main class="min-h-screen">
+<!-- Hero Section -->
+<section class="relative bg-inverse-surface text-on-primary py-24 overflow-hidden">
+<div class="absolute inset-0 opacity-20">
+<img alt="Logistics Terminal" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJUthEEbfFi56J7ddqRqjHnv0hTRH04XZaQ8yQQb0tPLKeKyWEGI-B9GNae6xSgDCOtDqQFVl-c912oOZESRN61NIXJ4ov1u05OR9m7kKiKwTWsuf5e5kHV3bvrxXWx0XgEBO0N1j5UfBM58RhOPmQAApuMdhw06VxrViliZRp5R4cfg9j5lMEvB2t46uNCZ30VC0dIx56SYDVGAUJ_xzUbSASP24TeHWZR3tx1k6pGvwOehpRAYJLjUMK8j5eviDYiDRUVdflyw"/>
+</div>
+<div class="relative max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<h1 class="font-h1 text-h1 max-w-2xl mb-6">Precision Logistics Quote</h1>
+<p class="font-body-lg text-body-lg max-w-xl text-surface-variant">Request a comprehensive freight estimate for your shipment across Australia. Technical accuracy meets heavy-duty reliability.</p>
+</div>
+</section>
+<!-- Quote Form Section -->
+<section class="py-24 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop -mt-16 relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left: Multi-step Form -->
+<div class="lg:col-span-8 bg-surface-container-lowest border border-outline-variant p-8 md:p-12 shadow-sm">
+<form action="mailto:Deol.freight@outlook.com" method="POST" enctype="text/plain" class="space-y-12" onsubmit="setTimeout(function() { window.location.reload(); }, 1000);">
+<!-- Step 1: Shipment Route -->
+<div>
+<div class="flex items-center gap-4 mb-8">
+<span class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold">01</span>
+<h2 class="font-h2 text-h2 uppercase text-[24px]">Shipment Route</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant">Origin Suburb/Postcode</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">location_on</span>
+<input name="Origin" class="w-full h-16 pl-12 border-outline-variant focus:border-primary focus:ring-0 text-body-md transition-colors" placeholder="e.g. Melbourne VIC 3000" type="text" required/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant">Destination Suburb/Postcode</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">near_me</span>
+<input name="Destination" class="w-full h-16 pl-12 border-outline-variant focus:border-primary focus:ring-0 text-body-md transition-colors" placeholder="e.g. Sydney NSW 2000" type="text" required/>
+</div>
+</div>
+</div>
+</div>
+<!-- Step 2: Cargo Details -->
+<div>
+<div class="flex items-center gap-4 mb-8">
+<span class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold">02</span>
+<div class="flex flex-col">
+<h2 class="font-h2 text-h2 uppercase text-[24px]">Cargo Information</h2>
+<p class="text-xs text-on-surface-variant opacity-75 mt-1">Leveraging expertise from large-scale operations like Linfox to secure your freight.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+<div class="space-y-2 md:col-span-2">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant">Cargo Type (Trucking Only)</label>
+<select name="Cargo_Type" class="w-full h-16 border-outline-variant focus:border-primary focus:ring-0 text-body-md transition-colors" required>
+<option>General Freight (LTL/FTL)</option>
+<option>B-Double / Semi-Trailer Loads</option>
+<option>Dangerous Goods (Road Compliant)</option>
+<option>Refrigerated Transport</option>
+<option>Overdimensional / Heavy Haulage</option>
+<option>Container Cartage</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant">Urgency</label>
+<select name="Urgency" class="w-full h-16 border-outline-variant focus:border-primary focus:ring-0 text-body-md transition-colors" required>
+<option>Standard (3-5 Days)</option>
+<option>Express (Next Day)</option>
+<option>Critical (ASAP)</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="space-y-2 border-l-4 border-primary-container pl-4 bg-surface-container-low p-4">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant">Length (cm)</label>
+<input name="Length_cm" class="w-full border-none bg-transparent p-0 text-h3 focus:ring-0 text-on-surface" placeholder="0" type="number"/>
+</div>
+<div class="space-y-2 border-l-4 border-primary-container pl-4 bg-surface-container-low p-4">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant">Width (cm)</label>
+<input name="Width_cm" class="w-full border-none bg-transparent p-0 text-h3 focus:ring-0 text-on-surface" placeholder="0" type="number"/>
+</div>
+<div class="space-y-2 border-l-4 border-primary-container pl-4 bg-surface-container-low p-4">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant">Height (cm)</label>
+<input name="Height_cm" class="w-full border-none bg-transparent p-0 text-h3 focus:ring-0 text-on-surface" placeholder="0" type="number"/>
+</div>
+<div class="space-y-2 border-l-4 border-primary-container pl-4 bg-surface-container-low p-4">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant">Weight (kg)</label>
+<input name="Weight_kg" class="w-full border-none bg-transparent p-0 text-h3 focus:ring-0 text-on-surface" placeholder="0" type="number" required/>
+</div>
+</div>
+</div>
+<!-- Step 3: Contact Details -->
+<div>
+<div class="flex items-center gap-4 mb-8">
+<span class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold">03</span>
+<h2 class="font-h2 text-h2 uppercase text-[24px]">Contact Details</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant">Full Name</label>
+<input name="Full_Name" class="w-full h-16 border-outline-variant focus:border-primary focus:ring-0 text-body-md transition-colors" placeholder="John Doe" type="text" required/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant">Company Name</label>
+<input name="Company_Name" class="w-full h-16 border-outline-variant focus:border-primary focus:ring-0 text-body-md transition-colors" placeholder="Enter Business Name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant">Email Address</label>
+<input name="Email" class="w-full h-16 border-outline-variant focus:border-primary focus:ring-0 text-body-md transition-colors" placeholder="john@company.com.au" type="email" required/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant">Phone Number</label>
+<input name="Phone" class="w-full h-16 border-outline-variant focus:border-primary focus:ring-0 text-body-md transition-colors" placeholder="+61" type="tel" required/>
+</div>
+</div>
+</div>
+<div class="pt-8">
+<button class="w-full md:w-auto px-12 h-16 bg-primary text-on-primary font-h3 uppercase tracking-widest hover:bg-primary-container hover:text-on-primary-container transition-all active:scale-95 shadow-lg flex items-center justify-center gap-4" type="submit">
+                            Request Quote
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest mt-4 opacity-50">Enterprise-grade reliability for every scale of haulage.</p>
+</div>
+</form>
+</div>
+<!-- Right: Information Sidebar -->
+<div class="lg:col-span-4 space-y-gutter">
+<!-- Why Choose Us -->
+<div class="bg-inverse-surface text-on-primary p-8 border-l-8 border-primary-container">
+<h3 class="font-h3 text-h3 mb-6 uppercase">Why Deol?</h3>
+<ul class="space-y-6">
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-primary-container">verified</span>
+<div>
+<p class="font-bold">Real-time Tracking</p>
+<p class="text-sm opacity-70">Monitor your shipment 24/7 with GPS precision.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-primary-container">local_shipping</span>
+<div>
+<p class="font-bold">Nationwide Fleet</p>
+<p class="text-sm opacity-70">Extensive reach across all Australian states.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-primary-container">group_work</span>
+<div>
+<p class="font-bold">Operational Excellence</p>
+<p class="text-sm opacity-70">Expertise honed through supporting majors like Linfox.</p>
+</div>
+</li>
+</ul>
+</div>
+<!-- Direct Support -->
+<div class="kinetic-fold p-8 text-on-primary">
+<h3 class="font-h3 text-h3 mb-4">Direct Support</h3>
+<p class="opacity-80 mb-6">Need a custom logistics solution or have complex requirements? Talk to our specialists.</p>
+<div class="space-y-4">
+<a class="flex items-center gap-4 text-h2 font-bold hover:text-primary-container transition-colors" href="tel:0410430003">
+<span class="material-symbols-outlined text-primary-container">phone_in_talk</span>
+                            0410430003
+                        </a>
+<a class="flex items-center gap-4 hover:text-primary-container transition-colors text-body-md" href="mailto:Deol.freight@outlook.com">
+<span class="material-symbols-outlined text-primary-container">mail</span>
+                            Deol.freight@outlook.com
+                        </a>
+</div>
+</div>
+<!-- Map/Location Info -->
+<div class="bg-surface-container-high p-8 border border-outline-variant">
+<h4 class="font-label-sm text-label-sm uppercase text-on-surface-variant mb-4">Operating Hub</h4>
+<img alt="Australia Connectivity" class="w-full h-48 object-cover mb-4 grayscale brightness-90 hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZd6pujgIxcqId15j-wQLnt228eQiMSmEmJIzI9G9CSM9GyAWOSpRxrWTfDvJIibql2mn68vN0HzCRwb5xc7WQEQOR9wRcrK1Rcc-gyCzShAvaXRMDVZFVfpSj9Qd--bJ0VgFU1seYOG-TYSZe8caZ-FOlajdfKT7-QhZ2avqWuXi0_lNeH2wJJXgPGfjhMPPh_EgMMrCH3O3pZUI1fenf7dL2_f1d-rh7kF5LJqyYUvqwbfKRdxjrC963x1Kw4vAMhgg_NhIJRQ"/>
+<p class="font-bold text-on-surface">Melbourne HQ</p>
+<p class="text-sm text-on-surface-variant">Logistics Dr, Truganina VIC 3029</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Compliance Logos / Trust Section -->
+<section class="py-16 bg-surface-container-low border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-wrap justify-between items-center gap-8 opacity-60 grayscale hover:grayscale-0 transition-all">
+<div class="flex items-center gap-2 text-on-surface"><span class="material-symbols-outlined text-[40px] text-primary">shield</span><span class="font-bold">NHVR COMPLIANT</span></div>
+<div class="flex items-center gap-2 text-on-surface"><span class="material-symbols-outlined text-[40px] text-primary">architecture</span><span class="font-bold">ISO 9001</span></div>
+<div class="flex items-center gap-2 text-on-surface"><span class="material-symbols-outlined text-[40px] text-primary">eco</span><span class="font-bold">GREEN LOGISTICS</span></div>
+<div class="flex items-center gap-2 text-on-surface"><span class="material-symbols-outlined text-[40px] text-primary">workspace_premium</span><span class="font-bold">AUSTRALIAN OWNED</span></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest text-on-surface border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-16 max-w-container-max mx-auto">
+<div class="col-span-1">
+<img alt="Deol Freight Carriers" class="h-10 w-auto mb-8" src="logo.png"/>
+<p class="font-label-sm text-label-sm text-on-surface-variant leading-relaxed mb-6">
+                Setting the standard for Australian transport and logistics through innovative technology and unparalleled commitment to safety.
+            </p>
+<div class="space-y-3">
+<a class="flex items-center gap-3 text-body-md font-bold text-primary hover:text-primary-container transition-colors" href="tel:0410430003">
+<span class="material-symbols-outlined">call</span>
+                    0410430003
+                </a>
+<a class="flex items-center gap-3 text-body-md text-on-surface-variant hover:text-primary transition-colors" href="mailto:Deol.freight@outlook.com">
+<span class="material-symbols-outlined">mail</span>
+                    Deol.freight@outlook.com
+                </a>
+</div>
+</div>
+<div>
+<h4 class="font-label-bold text-label-sm text-primary uppercase tracking-widest mb-8">Solutions</h4>
+<nav class="flex flex-col gap-4">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html">Tracking</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html">Service Areas</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html">Fleet Management</a>
+</nav>
+</div>
+<div>
+<h4 class="font-label-bold text-label-sm text-primary uppercase tracking-widest mb-8">Corporate</h4>
+<nav class="flex flex-col gap-4">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html">Compliance</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html">Carrier Login</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html">Privacy Policy</a>
+</nav>
+</div>
+<div>
+<h4 class="font-label-bold text-label-sm text-primary uppercase tracking-widest mb-8">Connect</h4>
+<div class="flex gap-4 mb-8">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">social_leaderboard</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">language</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-60">© 2024 Deol Freight Carriers. Australian Owned &amp; Operated.</p>
+</div>
+</div>
+</footer>
+</body></html>
